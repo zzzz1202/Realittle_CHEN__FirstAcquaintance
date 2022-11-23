@@ -30,7 +30,7 @@ $schema: Dialog
         名词解释:
           - 名词: 提示
             解释: |
-              将print（）函数中的___替换为字符串'Hello world！'。
+              将 `print()` 函数中的 ___ 替换为字符串 'Hello world！'。
 
     - 沙盒:
         代码: print("____")
