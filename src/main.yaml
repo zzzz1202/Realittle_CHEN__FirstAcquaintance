@@ -29,5 +29,5 @@ $schema: Dialog
 
     - 沙盒:
         代码: print("____")
-        案例: 打印
+        案例: print
         代码文件名: main.py
