@@ -1,0 +1,15 @@
+{
+  "input": "src",
+  "main": "main",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "version": "0.0.1",
+  "output": "out",
+  "name": "初识 Python",
+  "description": "在本节中，您将了解Python和工作区的基础知识，学习一些简单的数学运算，并打印结果。"
+}
