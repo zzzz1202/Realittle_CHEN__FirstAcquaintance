@@ -29,3 +29,4 @@ $schema: Dialog
 
     - 沙盒:
         代码: print("____")
+        沙盒类型: normal
