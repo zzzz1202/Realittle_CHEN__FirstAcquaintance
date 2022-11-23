@@ -34,7 +34,6 @@ $schema: Dialog
 
     - 沙盒:
         代码: print("____")
-        代码文件名: main.py
     - 发言:
         谁: 吴枫
         说:
