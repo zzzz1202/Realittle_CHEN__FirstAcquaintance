@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "初识 Python",
+  "description": "在本节中，您将了解Python和工作区的基础知识，学习一些简单的数学运算，并打印结果。",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "初识 Python",
-  "description": "在本节中，您将了解Python和工作区的基础知识，学习一些简单的数学运算，并打印结果。"
+  "cover": "https://static.cleword.cn/uploads/4d6a2cbc/tnT-d-hLafEvIjPGZ3lOZ.webp.png"
 }
